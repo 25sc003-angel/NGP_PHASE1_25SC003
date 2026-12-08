@@ -16,3 +16,33 @@ public class Main{
         System.out.println(a%10);
     }
 }
+
+//3rd program - GET FLOAT INPUT FROM USER AND PRINT IT
+import java.util.*;
+public class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        float f = obj.nextFloat();
+        System.out.println("The given input is: "+f);
+    }
+}
+
+//4th program - MODIFY FLOAT INPUT TO TWO DECIMAL POINTS AND PRINT IT
+import java.util.*;
+public class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        float n = obj.nextFloat();
+        System.out.printf("The given input is: %.2f ",n);
+    }
+}
+
+//5th program - GETTING CHARACTER INPUT FROM THE USER AND PRINT IT
+import java.util.*;
+public class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        char ch = obj.next().charAt(0);
+        System.out.println(ch);
+    }
+}
