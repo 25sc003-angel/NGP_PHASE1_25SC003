@@ -1,7 +1,18 @@
+// 1st program - BY USING ESCAPE SEQUENCE
 public class Main
 {
 	public static void main(String[] args) {
 		System.out.println("CATHERINE ANGEL");
 		System.out.println("NGP \"CS\" Batch");
 	}
+}
+
+//2nd program - PRINTING THE UNIT DIGIT OF A GIVEN NUMBER
+import java.util.*;
+public class Main{
+    public static void main(String [] args){
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        System.out.println(a%10);
+    }
 }
