@@ -107,4 +107,88 @@ public class Main{
 	}
 }
 
-//
+//10th program - POSITIVE OR NEGATIVE
+import java.util.*;
+public class Main{
+    public static void main (String[] args){
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        if(a==0)
+        System.out.println("Zero");
+        else if(a<0)
+        System.out.println("Negative");
+        else
+        System.out.println("Positive");
+    }
+}
+
+//11th program - DIVISIBILE BY 3 AND 5 
+import java.util.*;
+public class Main{
+    public static void main (String[] args){
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        if(a%3==0 && a%5==0)
+        System.out.println("HiHello!");
+        else if(a%5==0)
+        System.out.println("Hello");
+        else
+        System.out.println("Hi");
+    }
+}
+
+//12th program - LEAP YEAR OR NOT 
+import java.util.*;
+public class Main{
+    public static void main (String [] args){
+        Scanner obj = new Scanner(System.in);
+        int year = obj.nextInt();
+        if(year%400==0) //Century year
+        System.out.println("Leap Year");
+        else if(year%4==0 && year%100!=0) //Non-Century year
+        System.out.println("Leap Year");
+        else 
+        System.out.println("Not a Leap Year");
+    }
+}
+
+//13th program - DIVISIBLE BY 3 OR 5 
+import java.util.*;
+public class Main{
+    public static void main (String[] args){
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        if(a%3==0)
+        System.out.println("Hi");
+        if(a%5==0)
+        System.out.println("Hello");
+    }
+}
+
+//14th program - ELECTRICITY BILL 
+//1 to 100 units - 10
+//100 to 200 units - 15
+//200 to 300 units - 20
+//above 300 units - 25
+// 250 units bill = 100+100+25
+
+import java.util.*;
+public class Main{
+    public static void main (String [] args){
+        Scanner obj = new Scanner(System.in);
+        int units = obj.nextInt();
+        if(units<=100){
+        System.out.println(units*10);
+        }
+        else if(units<=200){
+            System.out.println(1000+((units-100)*15));
+        }
+        else if(units>200 && units<=300){
+            System.out.println(2500+((units-200)*20));
+        }
+        else{
+            System.out.println(4500+((units-300)*25));
+        }
+    }
+}
+
