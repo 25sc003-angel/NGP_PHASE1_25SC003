@@ -46,3 +46,65 @@ public class Main{
         System.out.println(ch);
     }
 }
+
+//6th program - CHECK GIVEN NUMBER EQUALS ZERO
+import java.util.*;
+public class Main{
+    public static void main (String[] args){
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        if (a==0)
+        System.out.println("Equal");
+        else
+        System.out.println("Not Equal");
+    } 
+}
+
+//7th program - GREATEST OF TWO NUMBERS 
+import java.util.*;
+public class Main{
+    public static void main (String[] args){
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        int b = obj.nextInt();
+        if(a>b)
+        System.out.printf("%d is greater",a);
+        else
+        System.out.printf("%d is greater",b);
+    }
+}
+
+//8th program - POSITIVE OR NEGATIVE  
+import java.util.*;
+public class Main{
+    public static void main (String[] args){
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        if (a==0){
+            System.out.println("Zero");
+        }
+        else if(a<0){
+            System.out.println("Negative");
+        }
+        else{
+            System.out.println("Positive");
+        }
+    }
+}
+
+//9th program - INPUT IS DIVISIBLE BY 3 OR NOT 
+import java.util.*;
+public class Main{
+	public static void main (String []args){
+		Scanner obj = new Scanner(System.in);
+		int a = obj.nextInt();
+		if(a%3==0)
+		System.out.println("DIVISIBLE BY 3");
+		else{
+			int b = a%3 ;
+			System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS "+b);
+		}
+	}
+}
+
+//
