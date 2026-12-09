@@ -186,4 +186,38 @@ public class Main{
     }
 }
 
-//26th program - 
+//26th program - REVERSE A NUMBER
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner obj = new Scanner(System.in);
+        int n = obj.nextInt();
+        int rev=0,d;
+        while(n!=0){
+            d = n%10;
+            rev = (rev*10)+d;
+            n = n/10;
+        }
+        System.out.print("Reverse: "+rev);
+    }
+}
+
+//27th program - number of occurences of a specific digit
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner obj = new Scanner(System.in);
+        int n = obj.nextInt();
+        int t = obj.nextInt();
+        int d,count=0;
+        while(n!=0){
+            d = n%10;
+            if(d==t){
+                count++;
+            }
+            n = n/10;
+        }
+        System.out.printf("Number of times %d occured : %d",t,count);
+    }
+}
+
