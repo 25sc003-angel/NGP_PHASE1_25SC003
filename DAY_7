@@ -1,5 +1,5 @@
 //Strings 
-// GET A STRING INPUTR FROM THE USER & PRINT IT : 
+// 78th program - GET A STRING INPUTR FROM THE USER & PRINT IT : 
 import java.util.*;
 class Main {
     public static void main (String[] args) {
@@ -11,7 +11,7 @@ class Main {
     }
 }
 
-// GET A STRING INPUTR FROM THE USER & PRINT IT : 
+// 79th program - GET A STRING INPUTR FROM THE USER & PRINT IT : 
 import java.util.*;
 class Main {
     public static void main (String[] args) {
@@ -23,7 +23,7 @@ class Main {
     }
 }
 
-// GETTING LENGTH OF THE STRING WITHOUT USING THE BUILT IN METHODS :
+// 80th program - GETTING LENGTH OF THE STRING WITHOUT USING THE BUILT IN METHODS :
 import java.util.*;
 class Main {
     public static void main (String[] args) {
@@ -37,7 +37,7 @@ class Main {
     }
 }
 
-//GETTING LENGTH OF THE STRING BY USING THE BUILT IN METHODS :
+// 81st program - GETTING LENGTH OF THE STRING BY USING THE BUILT IN METHODS :
 import java.util.*;
 class Main {
     public static void main(String[] args) {
@@ -50,7 +50,7 @@ class Main {
     }
 }
 
-// CALCULATING THE NUMBER OF WORDS :
+// 82nd program - CALCULATING THE NUMBER OF WORDS :
 import java.util.*;
 class Main {
     public static void main (String[] args) {
@@ -66,7 +66,7 @@ class Main {
     }
 }
 
-//CALCULATING THE NUMBER OF WORDS BY REMOVING LEADING & TRAILING SPACES :
+// 83rd program - CALCULATING THE NUMBER OF WORDS BY REMOVING LEADING & TRAILING SPACES :
 import java.util.*;
 class Main {
     public static void main (String[] args) {
@@ -82,7 +82,7 @@ class Main {
     }
 }
 
-// COUNT THE NO. OF VOWELS IN THE GIVEN STRING : 
+// 84th program - COUNT THE NO. OF VOWELS IN THE GIVEN STRING : 
 import java.util.*;
 class Main {
     public static void main (String[] args) {
@@ -98,7 +98,7 @@ class Main {
     }
 }
 
-// COUNTING VOWELS AFTER CONVERTING THEIR CASE : 
+// 85th program - COUNTING VOWELS AFTER CONVERTING THEIR CASE : 
 import java.util.*;
 class Main {
     public static void main (String[] args) {
@@ -114,15 +114,184 @@ class Main {
     }
 }
 
+//86th program - UPPER TO LOWER CASE WITHOUT USING BUILT IN METHODS : 
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter a string: ");
+    String s = sc.nextLine();
+    String sen;
+    for(char ch:s.toCharArray()){
+        ch=(char)(ch+32);//typecast , otherwise it stays as an integer
+        //+32 for Upper to lower
+        System.out.print(ch);
+    }   
+    }
+}
 
+//87th program - LOWER TO UPPER CASE WITHOUT USING BUILT IN METHODS :
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter a string: ");
+    String s = sc.nextLine();
+    String sen;
+    for(char ch:s.toCharArray()){
+        ch=(char)(ch-32);//typecast , otherwise it stays as an integer
+        //-32 for lower to upper 
+        System.out.print(ch);
+    }   
+    }
+}
 
+//88th program - TOGGLE THE STRINGS : (upper to lower & vice versa)
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter a string: ");
+    String s = sc.nextLine();
+    for(char ch:s.toCharArray()){
+        if(ch>=97 && ch<=122){
+        ch=(char)(ch-32);
+        System.out.print(ch);}
+        //typecast , otherwise it stays as an integer
+        //-32 for lower to upper
+        else if(ch>=65 && ch<=90){
+        ch=(char)(ch+32);
+        System.out.print(ch);}
+        else
+        System.out.print(ch);
+    }   
+    }
+}
 
+//89th program - REVERSING A STRINHG WITHOUT USING BUILT IN METHODS : 
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter a string: ");
+    String s = sc.nextLine();
+    String rev="";
+    for(char ch:s.toCharArray())
+    rev=ch+rev;
+    System.out.print(rev);
+    }
+}
 
+//FREQUENCY BASED PROBLEMS : 
+//90th program - FINDING THE UNIQUE ELEMENTS :
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter a string: ");
+    String s = sc.nextLine();
+    int arr[]=new int[128];
+    for(char ch:s.toCharArray())
+    arr[ch]++;
+    for(int i=0;i<128;i++){
+        if (arr[i]==1)
+        System.out.print((char)(i));
+    }
+    }
+}
 
+//91st program - COUNTING HOW MANY TIMES A LETTER OCCURED USING FREQUENCY &  PRINT THE FREQUENCY ALONG WITH THE LETTER : 
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter a string: ");
+    String s = sc.nextLine();
+    int arr[]=new int[128];
+    for(char ch:s.toCharArray())
+    arr[ch]++;
+    for(int i=0;i<128;i++){
+        if (arr[i]>0){
+        System.out.print((char)(i)+":"+arr[i]+" ");}
+    }
+    }
+}
 
+//92nd program - PALINDROME STRING OR NOT ? 
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter a string: ");
+    String s = sc.nextLine();
+    String rev="";
+    for(char ch:s.toCharArray())
+    rev=ch+rev;
+    if (rev.equals(s))
+    System.out.print("PALINDROME");
+    else
+    System.out.print("NOT A PALINDROME");
+    }
+}
 
+//93rd program - REVERSE EACH WORD SEPARATELY IN THE STRING : 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+            String s = sc.nextLine();
+            String res ="";
+            String b [] = s.split(" ");
+            for(String w:b){
+                String rev = "";
+                for(char ch : w.toCharArray())
+                    rev = ch+rev;
+                    res = res + rev +" ";
+               
+            }
+            System.out.print(res.trim());
+    }
+}
 
+//94th program - STRINGBUILDER - APPEND FUNCTION : 
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    String s1 = sc.nextLine();
+    String s2 = sc.nextLine();
+    StringBuilder scc = new StringBuilder(s1);
+    scc.append(s2);
+    System.out.print(scc);
+    }
+}
 
+//95th program - DELETE CERTAIN INDICES IN A STRING :
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    String s1 = sc.nextLine();
+    int s = sc.nextInt();
+    int e = sc.nextInt();
+    StringBuilder scc = new StringBuilder(s1);
+    scc.delete(s,e);
+    System.out.print(scc);
+    }
+}
+
+//96th program - DELETE A SPECIFIC INDEX VALUE : 
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    String s1 = sc.nextLine();
+    int i = sc.nextInt();
+    StringBuilder scc = new StringBuilder(s1);
+    scc.delete(i);
+    System.out.print(scc);
+    }
+}
 
 
 
