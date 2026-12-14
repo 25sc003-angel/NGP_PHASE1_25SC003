@@ -1,0 +1,139 @@
+//Strings 
+// GET A STRING INPUTR FROM THE USER & PRINT IT : 
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter a string: ");
+    String s = sc.nextLine();//accepts the line completely
+    System.out.println("You entered: ");
+    System.out.printf("%s",s);
+    }
+}
+
+// GET A STRING INPUTR FROM THE USER & PRINT IT : 
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter a string: ");
+    String s = sc.next(); //only accepts a single word , even if u enter a sentence
+    System.out.println("You entered: ");
+    System.out.printf("%s",s);
+    }
+}
+
+// GETTING LENGTH OF THE STRING WITHOUT USING THE BUILT IN METHODS :
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter a string: ");
+    String s = sc.nextLine();
+    int c=0;
+    for(char ch:s.toCharArray())
+    c++;
+    System.out.println(c);
+    }
+}
+
+//GETTING LENGTH OF THE STRING BY USING THE BUILT IN METHODS :
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a string: ");
+        String s = sc.nextLine();
+        int c = s.length(); 
+        System.out.print(c);
+        sc.close(); 
+    }
+}
+
+// CALCULATING THE NUMBER OF WORDS :
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter a string: ");
+    String s = sc.nextLine();
+    int words = 0;
+    for(char ch:s.toCharArray()){
+        if(ch==' ')
+        words++;
+    }
+    System.out.print(words+1);
+    }
+}
+
+//CALCULATING THE NUMBER OF WORDS BY REMOVING LEADING & TRAILING SPACES :
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter a string: ");
+    String s = sc.nextLine().trim();
+    int words = 0;
+    for(char ch:s.toCharArray()){
+        if(ch==' ')
+        words++;
+    }
+    System.out.print(words+1);
+    }
+}
+
+// COUNT THE NO. OF VOWELS IN THE GIVEN STRING : 
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter a string: ");
+    String s = sc.nextLine();
+    int vowels = 0;
+    for(char ch:s.toCharArray()){
+        if(ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U'||ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u')
+        vowels++;
+    }
+    System.out.print(vowels);
+    }
+}
+
+// COUNTING VOWELS AFTER CONVERTING THEIR CASE : 
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter a string: ");
+    String s = sc.nextLine().toLowerCase();//or we can use toUpperCase()
+    int vowels = 0;
+    for(char ch:s.toCharArray()){
+        if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u')
+        vowels++;
+    }
+    System.out.print(vowels);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
