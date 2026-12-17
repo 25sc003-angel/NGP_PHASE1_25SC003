@@ -1,0 +1,20 @@
+//
+class Grandfather{
+    void genX(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void genM(){
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+    Father f = new Father();
+    f.genX();
+    f.genM();
+    Grandfather g = new Grandfather();
+    g.genX();
+    }
+}
