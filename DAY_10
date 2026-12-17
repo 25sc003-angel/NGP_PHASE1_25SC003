@@ -1,4 +1,11 @@
-//
+//INHERITANCE :
+// Grandfather - genX - Silver
+// Father - genM - Gold
+// Son - genZ - Diamond
+// Daughter - genA -  Platinum
+// Mother - genB - Cash
+
+//110th program - INHERITANCE - SINGLE INHERITANCE :
 class Grandfather{
     void genX(){
         System.out.println("Silver");
@@ -16,5 +23,171 @@ class Main{
     f.genM();
     Grandfather g = new Grandfather();
     g.genX();
+    }
+}
+
+//111th program - INHERITANCE - MULTI-LEVEL INHERITANCE :
+class Grandfather{
+    void genX(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void genM(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void genZ(){
+        System.out.println("Diamond");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+    System.out.println("---Multi level Inheritance---");
+    System.out.println("Son properties");
+    Son s = new Son();
+    s.genX();
+    s.genM();
+    s.genZ();
+    System.out.println("Father properties");
+    Father f = new Father();
+    f.genX();
+    f.genM();
+    System.out.println("GrandFather properties");
+    Grandfather g = new Grandfather();
+    g.genX();
+    }
+}
+
+//112th program - INHERITANCE - HIERARCHICAL INHERITANCE :
+class Father{
+    void genM(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void genZ(){
+        System.out.println("Diamond");
+    }
+}
+class Daughter extends Father{
+    void genA(){
+        System.out.println("Platinum");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+    System.out.println("---Hierarchical Inheritance---");
+    System.out.println("Daughter properties");
+    Daughter d = new Daughter();
+    d.genM();
+    d.genA();
+    System.out.println("Son properties");
+    Son s = new Son();
+    s.genM();
+    s.genZ();
+    System.out.println("Father properties");
+    Father f = new Father();
+    f.genM();
+    }
+}
+
+//113th program - INHERITANCE - HYBRID INHERITANCE (with 2):
+class Grandfather{
+    void genX(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void genM(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void genZ(){
+        System.out.println("Diamond");
+    }
+}
+class Mother extends Father{
+    void genB(){
+        System.out.println("Cash");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+    System.out.println("---Hybrid Inheritance---");
+    System.out.println("Grandfather properties");
+    Grandfather g = new Grandfather();
+    g.genX();
+    System.out.println("Father properties");
+    Father f = new Father();
+    f.genX();
+    f.genM();
+    System.out.println("Mother properties");
+    Mother m = new Mother();
+    m.genX();
+    m.genM();
+    m.genB();
+    System.out.println("Son properties");
+    Son s = new Son();
+    s.genX();
+    s.genM();
+    s.genZ();
+    }
+}
+
+//114th program - INHERITANCE - HYBRID INHERITANCE (with 3):
+class Grandfather{
+    void genX(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void genM(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void genZ(){
+        System.out.println("Diamond");
+    }
+}
+class Mother extends Father{
+    void genB(){
+        System.out.println("Cash");
+    }
+}
+class Daughter extends Father{
+    void genA(){
+        System.out.println("Platinum");
+    }
+}
+
+class Main{
+    public static void main (String[] args) {
+    System.out.println("---Hybrid Inheritance---");
+    System.out.println("Grandfather properties");
+    Grandfather g = new Grandfather();
+    g.genX();
+    System.out.println("Father properties");
+    Father f = new Father();
+    f.genX();
+    f.genM();
+    System.out.println("Mother properties");
+    Mother m = new Mother();
+    m.genM();
+    m.genB();
+    m.genX();
+    System.out.println("Son properties");
+    Son s = new Son();
+    s.genX();
+    s.genM();
+    s.genZ();
+    System.out.println("Daughter properties");
+    Daughter d = new Daughter();
+    d.genX();
+    d.genM();
+    d.genA();
     }
 }
