@@ -215,3 +215,91 @@ class Main{
     
     }
 }
+
+//121st program - ABSTRACTION :
+import java.util.*;
+abstract class Vehicle
+{
+    abstract void Start();
+}
+class car extends Vehicle
+{
+    void Start()
+    {
+        System.out.println("Car starts by using key");
+    }
+}
+class Bike extends Vehicle
+{
+    void Start()
+    {
+        System.out.println("Bike starts by using self start");
+    }
+}
+class Main
+{
+    public static void main(String[] args)
+    {
+        car obj1 = new car();
+        obj1.Start();
+        Bike obj2 = new Bike();
+        obj2.Start();
+    }
+}
+
+//122nd program - MULTIPLE INHERITANCE :
+// two base class into a child class
+interface Camera{
+    void photo();
+}
+interface Music{
+    void playsongs();
+}
+class Vivo implements Camera,Music{
+    public void photo(){
+        System.out.println("Clarity is good!!");
+    }
+    public void playsongs(){
+        System.out.println("sound is clear without noise");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Vivo obj = new Vivo();
+        obj.photo();
+        obj.playsongs();
+    }
+}
+
+//Real time example :
+import java.util.Scanner;
+interface Payment{
+    abstract void pay(double amount);
+}
+class Gpay implements Payment{
+    public void pay(double amount){
+        System.out.println("Your payment of "+amount+"is successful using gpay");
+    }
+}
+class Debitcard implements Payment{
+    public void pay(double amount){
+        System.out.println("Your payment of "+amount+"is successful using Debitcard");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter your method: ");
+        String m = sc.nextLine();
+        System.out.println("Enter your amount: ");
+        double amount = sc.nextDouble();
+        if(m.equals("Gpay")){
+            Gpay g = new Gpay();
+            g.pay(amount);
+        }
+        else{
+            Debitcard d = new Debitcard();
+            d.pay(amount);
+        }
+    }
+}
