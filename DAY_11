@@ -1,0 +1,217 @@
+//116th program - Compile time polymorphism - using diff no. of parameters :
+import java.util.*;
+class Main{
+    void add(int a,int b){
+        System.out.println(a+b);
+    }
+    void add(int a,int b,int c){
+        System.out.println(a+b+c);
+    }
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int a = sc.nextInt();
+    int b = sc.nextInt();
+    int c = sc.nextInt();
+    Main obj = new Main();
+    obj.add(a,b);
+    obj.add(a,b,c);
+    }
+}
+
+//117th program - Compile time polymorphism - using diff types of parameters :
+import java.util.*;
+class Main{
+    void display(int a,float b){
+        System.out.println(a+" "+b);
+    }
+    void display(double c ,char d){
+        System.out.println(c+" "+d);
+    }
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int a = sc.nextInt();
+    float b = sc.nextFloat();
+    double  c = sc.nextDouble();
+    char d = sc.next().charAt(0);
+    Main obj = new Main();
+    obj.display(a,b);
+    obj.display(c,d);
+    }
+}
+
+//118th program - Compile time polymorphism - using diff types of parameters :
+import java.util.*;
+class Main{
+    void display(int a,float b){
+        System.out.println(a+" "+b);
+    }
+    void display(float b,int a){
+        System.out.println(b+" "+a);
+    }
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int a = sc.nextInt();
+    float b = sc.nextFloat();
+    Main obj = new Main();
+    obj.display(a,b);
+    obj.display(b,a);
+    }
+}
+
+//119th program - Compile time Polymorphism - real time student mark calculator example:
+import java.util.*;
+class Student{
+    String Name;
+    int reg;
+    Student(String Name,int reg){
+        this.Name=Name;
+        this.reg=reg;
+        System.out.println("Name: "+Name);
+        System.out.println("Register Number: "+reg);
+    }
+    void sub2(int m1,int m2){
+        System.out.print(m1+m2);
+    }
+    void sub2(int m1,int m2,int m3){
+        System.out.print(m1+m2+m3);
+    }
+    void sub2(int m1,int m2,int m3,int m4){
+        System.out.print(m1+m2+m3+m4);
+    }
+}
+public class Main{
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter your name: ");
+    String Name = sc.nextLine();
+    System.out.println("Enter your roll number: ");
+    int reg = sc.nextInt();
+    System.out.println("Enter your number of subjects: ");
+    int n = sc.nextInt();
+    System.out.println("Enter your marks for "+n+" subjects: ");
+    for(int i=0;i<n;i++){
+        if(n==2){
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+            Student two = new Student(Name,reg);
+            two.sub2(m1,m2);
+            break;
+        }
+        if(n==3){
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+            int m3 = sc.nextInt();
+            Student three = new Student(Name,reg);
+            three.sub2(m1,m2,m3);
+            break;
+        }
+        if(n==4){
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+            int m3 = sc.nextInt();
+            int m4 = sc.nextInt();
+            Student four = new Student(Name,reg);
+            four.sub2(m1,m2,m3,m4);
+            break;
+        }
+    }
+    
+    }
+}
+
+//120th program - Method overriding :
+class Payment{
+    void pay(){
+        System.out.println("payment should be processed by bank");
+    }
+}
+class Gpay extends Payment{
+    void pay(){
+        System.out.println("pin is required");
+    }
+}
+class Debitcard extends Payment{
+    void pay(){
+        System.out.println("Number & expiry date is required");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+    Payment obj = new Gpay();
+    obj.pay();
+    Payment c = new Debitcard();
+    c.pay();
+    }
+}
+
+//121st program -  Area calculator using 
+import java.util.Scanner;
+class Shape{
+    final float pie = 3.14f;
+    Shape(){
+    }
+     void calculateArea(){
+     System.out.println("Shapes are Circle , Triangle and Rectangle !");
+    }
+}
+class Circle extends Shape{
+    int r;
+    Circle(int r){
+        this.r=r;
+    }
+    void calculateArea(){
+        System.out.println("Area of circle is :"+(pie*r*r));
+        }
+    
+}
+class Triangle extends Shape{
+    int ba;
+    int h;
+    Triangle(int ba,int h){
+        this.ba=ba;
+        this.h=h;
+    }
+    void calculateArea(){
+        System.out.println("Area of triangle is :"+(0.5*ba*h));
+        }
+    
+}
+class Rectangle extends Shape{
+    int l , b;
+    Rectangle(int l,int b){
+        this.l=l;
+        this.b=b;
+    }
+    void calculateArea(){
+        System.out.println("Area of rectangle is :"+(l*b));
+        }
+    
+}
+class Main{
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter Radius : ");
+    int r = sc.nextInt();
+    System.out.println("Enter Length : ");
+    int l = sc.nextInt();
+    System.out.println("Enter Breadth : ");
+    int b = sc.nextInt();
+    System.out.println("Enter Height : ");
+    int h = sc.nextInt();
+    System.out.println("Enter Base : ");
+    int ba = sc.nextInt();
+    
+    Shape sh = new Shape();
+    sh.calculateArea();
+    
+    Shape C = new Circle(r);
+    C.calculateArea();
+    
+    Shape T = new Triangle(ba,h);
+    T.calculateArea();
+    
+    Shape R = new Rectangle(l,b);
+    R.calculateArea();
+    
+    }
+}
