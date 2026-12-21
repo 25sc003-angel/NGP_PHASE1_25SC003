@@ -1,0 +1,16 @@
+//COLLECTION INTERFACE :
+//123.ARRAYLIST PROGRAM :
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj = new ArrayList();
+        obj.add(10);
+        obj.add(20);
+        obj.add(3.4);
+        obj.add('a');
+        obj.add("hello");
+        System.out.println(obj);
+    }
+}
+
+//124.
