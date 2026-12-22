@@ -1,0 +1,169 @@
+//132. Built in methods of Hashset -> using single hashset
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        HashSet<Integer> hs = new HashSet<>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();//5
+        for(int i=0;i<n;i++){
+            hs.add(sc.nextInt());//10 20 300 190 76
+        }
+        hs.remove(10);//20 300 190 76
+        System.out.println(hs);//prints with its own priority , may be 20 300 190 76
+        System.out.println(hs.contains(20));// true
+        System.out.println(hs.size());//4
+        hs.add(10);// order is different but o/p is : 20 300 190 76 10 ; but no o/p
+        
+        Iterator<Integer> it = hs.iterator();
+        while(it.hasNext()){
+            //int number = it.next();
+            System.out.println(it.next());//prints all : 20 300 190 76 10
+        }
+        hs.clear();// hs is emptied !!
+        System.out.println(hs.isEmpty());// true
+    }
+}
+
+//133. Built in methods using 2 hashsets :
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        HashSet<Integer> hs = new HashSet<>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();//3
+        for(int i=0;i<n;i++){
+            hs.add(sc.nextInt());//10 20 30
+        }
+        HashSet<Integer> hs2 = new HashSet<>();
+        int m = sc.nextInt();//3
+        for(int i=0;i<m;i++){
+            hs2.add(sc.nextInt());//20 30 40
+        }
+        //System.out.println(hs.addAll(hs2));//true -> means added
+        //System.out.print(hs);// 10 20 30 40 -> order differs
+        //System.out.println(hs.removeAll(hs2));//true -> means removed all common elements in hs
+        //System.out.print(hs);// 10 -> 20 , 30 are common and removed only from hs
+        //System.out.print(hs2);// 20 30 40 -> og set
+        //System.out.println(hs.retainAll(hs2));// true -> 
+        //means collected all common elements from both sets and stored it in hs !!
+        //System.out.print(hs);// hs only has common elements now -> 20 , 30
+    }
+}
+
+//134. Linked Hash Set methods using single linked Hash set :
+import java.util.*;
+class Main
+{
+    public static void main(String args[])
+    {
+        LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+        lhs.add(10);
+        lhs.add(20);
+        lhs.add(30);
+        lhs.add(40);
+        lhs.add(50);
+        Iterator<Integer> it = lhs.iterator();
+        while(it.hasNext())
+        {
+            System.out.println(it.next());// prints 10 20 30 40 50
+        }
+        lhs.remove(10);// 20 30 40 50 -> removes 10 , but no o/p 
+        System.out.println(lhs.contains(20));// true
+        System.out.println(lhs.size());// 4
+        System.out.println(lhs.isEmpty());// false
+        lhs.clear();// empties
+        System.out.println("After clearing : ");
+        System.out.println(lhs.isEmpty());// true
+    }
+} 
+
+//135. Linked Hash Set methods using two linked Hash sets :
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();//3
+        for(int i=0;i<n;i++){
+            lhs.add(sc.nextInt());//10 20 30
+        }
+        LinkedHashSet<Integer> lhs2 = new LinkedHashSet<>();
+        int m = sc.nextInt();//3
+        for(int i=0;i<m;i++){
+            lhs2.add(sc.nextInt());//20 30 40
+        }
+        //System.out.println(lhs.addAll(lhs2));//true -> means added
+        //System.out.print(lhs);// 10 20 30 40 -> duplicates ignored , order is the same as given !
+        //System.out.println(lhs.removeAll(lhs2));//true -> means removed all common elements in hs
+        //System.out.print(lhs);// 10 -> 20 , 30 are common and removed only from lhs
+        //System.out.print(lhs2);// 20 30 40 -> og set
+        //System.out.println(lhs.retainAll(lhs2));// true -> 
+        //means collected all common elements from both sets and stored it in lhs !!
+        //System.out.print(lhs);// hs only has common elements now -> 20 , 30
+    }
+}        
+
+//136. Built in methods of Tree Set : -> single tree set :
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        TreeSet<Integer> ts = new TreeSet<>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();//6
+        for(int i=0;i<n;i++){
+            ts.add(sc.nextInt());// 20 10 40 30 60 50 
+        }
+        // within tree -> 10 20 30 40 50 60
+        ts.remove(10);// 20 30 40 50 60 -> no o/p
+        System.out.println(ts);// prints 20 30 40 50 60
+        System.out.println(ts.contains(20));// true
+        System.out.println(ts.size());// 5
+        Iterator<Integer> it = ts.iterator();
+        while(it.hasNext()){
+            System.out.print(it.next()+" ");// 20 30 40 50 60
+        }
+        System.out.println();
+        System.out.println(ts.isEmpty());// false
+        System.out.println(ts.first());//20 -> smallest & first
+        System.out.println(ts.last());// 60 -> largest & last
+        System.out.println(ts.higher(30));//40 -> next highest number , not completely highest
+        System.out.println(ts.lower(40));//30 -> next lowest number , not completely lowest 
+        System.out.println(ts.ceiling(17));// 20 -> closest higher than the given number
+        System.out.println(ts.floor(35));// 30 -> closest lower number than the given number 
+        // note : ceiling and floor are numbers that does not belong within the given set , they are random numbers.
+        System.out.println(ts.pollFirst());//20 -> prints and deletes the smallest number 
+        System.out.println(ts.pollLast());// 60 -> prints and deletes the largest number
+        // now tree set is : 30 40 50
+        System.out.println(ts.descendingSet());// 50 40 30 -> reverse set
+        System.out.println(ts.subSet(30,50));//30 40 -> start is included , end is excluded by default , range is printed
+        ts.clear();// emptied
+        System.out.println(ts.isEmpty());// true
+    }
+}
+
+//137. Built in methods of Tree Set : -> with 2 tree sets :
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        TreeSet<Integer> ts = new TreeSet<>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();//3
+        for(int i=0;i<n;i++){
+            ts.add(sc.nextInt());//10 20 30
+        }
+        TreeSet<Integer> ts2 = new TreeSet<>();
+        int m = sc.nextInt();//3
+        for(int i=0;i<m;i++){
+            ts2.add(sc.nextInt());//20 30 40
+        }
+        //System.out.println(ts.addAll(ts2));//true -> means added
+        //System.out.print(ts);// 10 20 30 40 -> duplicates ignored , order is SORTED order !
+        //System.out.println(ts.removeAll(ts2));//true -> means removed all common elements in ts
+        //System.out.print(ts);// 10 -> 20 , 30 are common and removed only from ts
+        //System.out.print(ts2);// 20 30 40 -> og set
+        System.out.println(ts.retainAll(ts2));// true -> 
+        //means collected all common elements from both sets and stored it in ts !!
+        System.out.print(ts);// hs only has common elements now -> 20 , 30
+        // no matter what it does , order is always returned in sorted manner !!
+    }
+}
