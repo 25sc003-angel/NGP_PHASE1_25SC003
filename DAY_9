@@ -1,4 +1,4 @@
-//102nd program - CREATING A DEFAULT CONSTRUCTOR :
+//102nd program - CREATING A DEFAULT CONSTRUCTOR:
 public class Main{
     int rollno;
     String name;
