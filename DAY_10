@@ -217,3 +217,26 @@ class Main{
         o.display();
     }
 }
+
+//138. Final , finally , finalize() :
+// final as a variable keyword 
+// finally as a try catch block 
+// finalize () as a noninheritable method 
+public class Main {
+    final int MAX_VALUE = 100;
+    public static void main(String[] args) {
+        Main obj = new Main();
+        System.out.println("1. final variable value: " + obj.MAX_VALUE);
+        try {
+            int result = 10 / 0;
+        } catch (ArithmeticException e) {
+            System.out.println("2. catch block: Exception caught.");
+        } finally {
+            System.out.println("2. finally block: This always runs for cleanup.");
+        }
+        obj = null;
+    }
+    protected void finalize() throws Throwable {
+        System.out.println("3. finalize() method: Object is being garbage collected.");
+    }
+}
