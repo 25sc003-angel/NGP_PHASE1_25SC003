@@ -1,4 +1,4 @@
-//116th program - Compile time polymorphism - using diff no. of parameters :
+//116th program - Compile time polymorphism - using diff no. of parameters :-
 import java.util.*;
 class Main{
     void add(int a,int b){
