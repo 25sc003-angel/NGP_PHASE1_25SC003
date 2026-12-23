@@ -237,3 +237,57 @@ class Main{
         System.out.println(q);
         }
     }
+
+//142. Priority queue :
+import java.util.*;
+class Main
+{
+    public static void main (String[] args)
+    {
+        PriorityQueue<Integer> q = new PriorityQueue<>();
+        q.add(30);
+        q.add(10);
+        q.add(20);
+        System.out.println("1. add() : "+q);
+        q.offer(40);
+        q.offer(50);
+        System.out.println("2. offer() : "+q);
+        System.out.println("3. peek() : "+q.peek());
+        System.out.println("4. element() : "+q.element());
+        System.out.println("5. poll() : "+q.poll());
+        q.remove(10);
+        System.out.println("6. remove() : "+q);
+        System.out.println("7. size() : "+q.size());
+        System.out.println("8. isEmpty() : "+q.isEmpty());
+        System.out.println("9. contains() : "+q.contains(50));
+        q.clear();
+        System.out.println("10. clear() : "+q);
+        q.add(10);
+        q.add(20);
+        q.add(30);
+        PriorityQueue<Integer> q2 = new PriorityQueue<>();
+        q2.add(5);
+        q2.add(60);
+        q.addAll(q2);
+        System.out.println("11. addAll() : "+q);
+        q.removeAll(q2);
+        System.out.println("12. removeAll() : "+q);
+        q.add(100);
+        q.add(200);
+        q2.add(900);
+        q2.add(200);
+        q.retainAll(q2);
+        System.out.println("13. retainAll() : "+q);
+        System.out.println("14. comparator() : "+q.comparator());
+        q.add(500);
+        q.add(600);
+        Iterator<Integer> it = q.iterator();
+        while(it.hasNext())
+        {
+            System.out.println("15. iterator() : "+it.next());
+        }
+        Object[] arr = q.toArray();
+        System.out.println("16. array[] : "+Arrays.toString(arr));
+    }
+    }
+    
