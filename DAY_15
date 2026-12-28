@@ -1,4 +1,4 @@
-//
+//149. SUM OF AN ARRAY USING RECURSION :
 import java.util.*;
 public class Main
 {
@@ -19,7 +19,7 @@ public class Main
 	}
 }
 
-//
+//150. MAXIMUM OF AN ARRAY USING RECURSION :
 import java.util.*;
 public class Main
 {
@@ -43,4 +43,111 @@ public class Main
 	}
 }
 
-//
+//151. REVERSE THE STRING USING RECURSION :
+import java.util.*;
+class Main{
+    static void rev(int arr[],int s,int e){
+        if(s>=e)
+            return;
+        int temp = arr[s];
+        arr[s]=arr[e];
+        arr[e]=temp;
+        rev(arr,s+1,e-1);
+    }
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+        }
+        int s=0,e=n-1;
+        rev(arr,s,e);
+        for(int i:arr)
+        System.out.print(i+" ");
+    }
+}
+
+//152. FIBONACCI SERIES:
+import java.util.*;
+class Main {
+static int fib(int n) {
+if(n==0||n==1)
+return n;
+return fib(n-1)+fib(n-2);
+}
+public static void main (String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int s = fib(n);
+System.out.print("Fibonacci Series of N: " + s);
+}
+}
+
+//153. FACTORIAL OF N NUMBER:
+import java.util.*;
+class Main {
+static int fact(int n) {
+if(n==0||n==1)
+return 1;
+return n*fact(n-1);
+}
+public static void main (String[] args) {
+   Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int s = fact(n);
+System.out.print("Factorial of N: " + s);
+}
+}
+
+//154. SUM OF N NATURAL NUMBERS:
+import java.util.*;
+class Main {
+static int sum(int n) {
+if(n==0)
+return 0;
+int res = sum(n-1);
+return n+res;
+}
+public static void main (String[] args) {
+   Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int s = sum(n);
+System.out.print("Sum of N natural numbers: " + s);
+}
+}
+
+//155. TYPES OF RECURSIONS :
+HEAD RECURSION:
+import java.util.*;
+class Main{
+    static void display(int n){
+        if(n>0){
+          display(n-1);          //
+          System.out.print(n + " ");
+        }
+    }
+    public static void main (String[] args) {
+        int n = 3;
+        display(n);
+    }
+}
+OUTPUT:
+1 2 3
+
+TAIL RECURSION:
+import java.util.*;
+class Main{
+    static void display(int n){
+        if(n>0){
+          System.out.print(n + " ");
+          display(n-1);
+        }
+    }
+    public static void main (String[] args) {
+        int n = 3;
+        display(n);
+    }
+}
+OUTPUT:
+3 2 1
